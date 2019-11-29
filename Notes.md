@@ -32,6 +32,3 @@ explored. Much recent research therefore focuses on developing methods
 that reduce the cost of these performance estimations.
 
 Source:
-
-
-
