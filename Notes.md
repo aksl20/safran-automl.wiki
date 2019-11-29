@@ -25,4 +25,13 @@ an overview of existing work in this field of research and categorize them accor
 
 ![nas illustration](https://github.com/aksl20/safran-automl/blob/documentation/doc/image/illustration-nas.PNG)
 
+- __Search Space__: The search space defines which architectures can be represented in principle. Incorporating prior knowledge about properties wellsuited for a task can reduce the size of the search space and simplify the search. However, this also introduces a human bias, which may preventfinding novel architectural building blocks that go beyond the current human knowledge.
+- __Search Strategy__: The search strategy details how to explore the search space. It encompasses the classical exploration-exploitation trade-off since, on the one hand, it is desirable to find well-performing architectures quickly, while on the other hand, premature convergence to a region of suboptimal architectures should be avoided.
+- __Performance Estimation Strategy__ The objective of NAS is typically to find architectures that achieve high predictive performance on unseen data. Performance Estimation refers to the process of estimating this performance: the simplest option is to perform a standard training and validation of the architecture on data, but this is unfortunately computationally expensive and limits the number of architectures that can be
+explored. Much recent research therefore focuses on developing methods
+that reduce the cost of these performance estimations.
+
+Source:
+
+
 
