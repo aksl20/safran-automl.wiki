@@ -17,6 +17,6 @@ General plan for the project
 
 Use of Github for the collaboration working
 1. Personal notes on the articles/understanding of methods will be collected and published on github - wiki  
-2. Work with the [Git-Flow](https://danielkummer.github.io/git-flow-cheatsheet/) method to control the version and project progress
+2. Work with the [Git-Flow](https://danielkummer.github.io/git-flow-cheatsheet/) method to control the version and project progress. On the first stage of project: Etat de l'art, we work on the "documentation" branch and then merge to master.  
 
 Store the large files (eg. pdf) in this [Google Drive shared folder](https://drive.google.com/openid=1sbxGKqA4fVmUbx57oxWcvVemMSG07uKm) 
