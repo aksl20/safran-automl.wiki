@@ -1,17 +1,22 @@
-# Explore the resources sent by Florence
-Site is 
-List of useful links
-AutoDL Challenge: A collection of series of AutoML challenges (just like the competitions in Kaggle) held since 2015 for reaching the immediate practical interest of the field progresses as milestones. Could it be of interest for us to participate in one of these challenges ? 
-A first glance at a challenge on 2016: it consists of 
-Full Model Selection - the hyper-model parameters (combination of all ! : preprocessing parameters, prediction model parameters etc...), two levels : prediction model and hyper model.
+# First meeting of the projet fil rouge 
+Resources : 
+* Explore the resources sent by Florence
+    * [AutoML website](https://www.automl.org/) combines all types of resources in the domaine of AutoML.
+    * [Databricks](https://docs.databricks.com/applications/machine-learning/automl/)' documentation on AutoML 
+* Something helpful:
+    * [AutoML/DL Challenge](https://autodl.chalearn.org/home) : A collection of series of AutoML challenges (just like the competitions in Kaggle) held since 2015 for reaching the immediate practical interest of the field progresses as milestones. Could it be of interest for us to participate in one of these challenges ? The advantage is that these challenges provide data and problems in details which facilitates the understanding of the abstract conceptions in AutoML. This remains to be discussed with Florence and Nacim. (Note : the organisers are near us Isabelle Guyon, U. Paris-Saclay; UPSud/INRIA, the challenges should be famous here).  
 
-Optimisation of hyper-parameters
-Strategies of model search
-       
-Awesome-AutoML-Papers https://github.com/hibayesian/awesome-automl-papers
 Questions for meeting with Florence on 3 dec 12h45 to 13h30
-Do we focalize on only deep-learning/neutral networks in this project?
-How to make this project from a large general abstract one to something with details, clear targets that we can deal with? 
-Begin with the understanding of NAS? 
+1. Do we focalize on only deep-learning/neutral networks in this project?
+2. How to make this project from a large general abstract one to something with details, clear targets that we can deal with? 
+3. From our limited understanding, NAS is not the only method for hyper-parameters searching, others like Blackbox HPO, do we need to consider ?
  
-General plan for steps ?
+General plan for the project
+1. A presentation of progress needs to be done by the end of Jan 2020
+2. The total project ends at June 2020
+
+Use of Github for the collaboration working
+1. Personal notes on the articles/understanding of methods will be collected and published on github - wiki  
+2. Work with the [Git-Flow](https://danielkummer.github.io/git-flow-cheatsheet/) method to control the version and project progress
+
+Store the large files (eg. pdf) in this [Google Drive shared folder (https://drive.google.com/openid=1sbxGKqA4fVmUbx57oxWcvVemMSG07uKm) 
