@@ -7,7 +7,7 @@ Resources :
     * [AutoML/DL Challenge](https://autodl.chalearn.org/home) : A collection of series of AutoML challenges (just like the competitions in Kaggle) held since 2015 for reaching the immediate practical interest of the field progresses as milestones. Could it be of interest for us to participate in one of these challenges ? The advantage is that these challenges provide data and problems in details which facilitates the understanding of the abstract conceptions in AutoML. This remains to be discussed with Florence and Nacim. (Note : the organisers are near us Isabelle Guyon, U. Paris-Saclay; UPSud/INRIA, the challenges should be famous here).  
 
 Questions for meeting with Florence on 3 dec 12h45 to 13h30
-1. Do we focalize on only deep-learning/neutral networks in this project?
+1. Do we focalize on only deep-learning/neutal networks in this project?
 2. How to make this project from a large general abstract one to something with details, clear targets that we can deal with? 
 3. From our limited understanding, NAS is not the only method for hyper-parameters searching, others like Blackbox HPO, do we need to consider ?
  
